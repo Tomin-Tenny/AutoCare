@@ -1,0 +1,67 @@
+{
+  "vehicles": [
+    {
+      "vehicleName": "Tomin bike",
+      "vehicleType": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Electra",
+      "registrationNumber": "KL08BF6802",
+      "fuelType": "Petrol",
+      "year": "2015",
+      "id": "1XKklSXs3aY"
+    },
+    {
+      "vehicleName": "alfred bike",
+      "vehicleType": "Bike",
+      "brand": "Honda",
+      "model": "CD deluxe",
+      "registrationNumber": "kl06ab5612",
+      "fuelType": "Petrol",
+      "year": "2008",
+      "id": "umbgOBSI4SQ"
+    }
+  ],
+  "fuelRecords": [
+    {
+      "vehicleId": "1XKklSXs3aY",
+      "date": "2026-11-05",
+      "quantity": 10,
+      "price": 119,
+      "total": 1190,
+      "odometer": 1000,
+      "id": "jCRWnr2JYl4"
+    },
+    {
+      "vehicleId": "umbgOBSI4SQ",
+      "date": "2026-11-05",
+      "quantity": 10,
+      "price": 119,
+      "total": 1190,
+      "odometer": 2000,
+      "id": "6LVVq4vPYbw"
+    }
+  ],
+  "serviceRecords": [
+    {
+      "vehicleId": "1XKklSXs3aY",
+      "date": "2026-11-05",
+      "serviceType": "Repair",
+      "description": "tire puncture",
+      "serviceCenter": "greese monkey",
+      "cost": "10",
+      "odometer": "1000",
+      "id": "mhSAF1O_uqQ"
+    },
+    {
+      "vehicleId": "umbgOBSI4SQ",
+      "date": "2026-11-05",
+      "serviceType": "Battery Replacement",
+      "description": "amaron",
+      "serviceCenter": "greese monkey",
+      "cost": "3500",
+      "odometer": "2000",
+      "id": "BN_6EC039TY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
